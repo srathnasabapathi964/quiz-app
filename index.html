@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPORTS RETRO QUIZ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <h1>SPORTS<br>RETRO QUIZ</h1>
+            <p>TEST YOUR SPORTS KNOWLEDGE IN PIXELS!</p>
+            <button class="btn" onclick="startGame()">PRESS START</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="progress-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            <div id="question-count" class="question-info">QUESTION 1/5</div>
+            <p id="question">Question text goes here?</p>
+            <div class="options-grid" id="options-container">
+                <!-- Options are injected by script.js -->
+            </div>
+            <p id="timer">10</p>
+            <div id="feedback" class="feedback"></div>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="result-screen" class="screen">
+            <h1>GAME OVER</h1>
+            <p id="final-score">SCORE: 0/5</p>
+            <p id="rank-text">RANK: ROOKIE</p>
+            <p id="timeups-text">TIME'S UP: 0</p>
+            <button class="btn secondary" onclick="restartGame()">REPLAY</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
